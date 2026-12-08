@@ -5,13 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a1b87990-6c7c-4266-9076-ea00b6aaafa1" name="Changes" comment="Dec 1 Practice JavawithDSA">
-      <change afterPath="$PROJECT_DIR$/src/Class_02_12_2026/DoWhile.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Class_02_12_2026/Loops1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Class_02_12_2026/Q1.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Class_02_12_2026/Q2.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Class_02_12_2026/Q3.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Class_02_12_2026/Q4.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Class_02_12_2026/Whileloop.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ_08_12/HoolowRectangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ_08_12/SolidRectangle.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -29,6 +24,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "Dkrishnamohanpanda"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Dkrishnamohanpanda/JavaWithDsaDKM.git",
+    "accountId": "22da625b-b296-4158-982b-e8a3bacff72b"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -45,6 +52,7 @@
     "Application.Break.executor": "Run",
     "Application.DoWhile.executor": "Run",
     "Application.Example1.executor": "Run",
+    "Application.HoolowRectangle.executor": "Run",
     "Application.IfElse1.executor": "Run",
     "Application.IfElse2.executor": "Run",
     "Application.IfElse3.executor": "Run",
@@ -55,6 +63,7 @@
     "Application.Q2.executor": "Run",
     "Application.Q3.executor": "Run",
     "Application.Q4.executor": "Run",
+    "Application.SolidRectangle.executor": "Run",
     "Application.Variable.executor": "Run",
     "Application.Whileloop.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -63,7 +72,7 @@
     "onboarding.tips.debug.path": "C:/Users/dkris/IdeaProjects/JAVA By SK/src/Main.java"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.Q4">
+  <component name="RunManager" selected="Application.HoolowRectangle">
     <configuration name="DoWhile" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="Class_02_12_2026.DoWhile" />
       <module name="JavaWithDsa" />
@@ -77,12 +86,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Loops1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Class_02_12_2026.Loops1" />
+    <configuration name="HoolowRectangle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternsQ_08_12.HoolowRectangle" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Class_02_12_2026.*" />
+          <option name="PATTERN" value="PatternsQ_08_12.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -116,12 +125,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Whileloop" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Class_02_12_2026.Whileloop" />
+    <configuration name="SolidRectangle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternsQ_08_12.SolidRectangle" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Class_02_12_2026.*" />
+          <option name="PATTERN" value="PatternsQ_08_12.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -129,26 +138,13 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration default="true" type="JetRunConfigurationType">
-      <module name="JavaWithDsa" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
-      <module name="JavaWithDsa" />
-      <option name="filePath" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.HoolowRectangle" />
+        <item itemvalue="Application.SolidRectangle" />
         <item itemvalue="Application.Q4" />
         <item itemvalue="Application.Q3" />
         <item itemvalue="Application.DoWhile" />
-        <item itemvalue="Application.Whileloop" />
-        <item itemvalue="Application.Loops1" />
       </list>
     </recent_temporary>
   </component>
