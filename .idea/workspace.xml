@@ -4,10 +4,18 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a1b87990-6c7c-4266-9076-ea00b6aaafa1" name="Changes" comment="Dec 1 Practice JavawithDSA">
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ_08_12/HoolowRectangle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ_08_12/SolidRectangle.java" afterDir="false" />
+    <list default="true" id="a1b87990-6c7c-4266-9076-ea00b6aaafa1" name="Changes" comment="Dec 8 Practice JavawithDSA">
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ/FloydTriangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ/HalfPyramid.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ/HalfPyramidWithNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ/InverseHalfPyramid.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ/InverseHalfPyramidWithNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ/InverseRotatedHalfPyramid.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternsQ/Trianle01.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/PatternsQ_08_12/HoolowRectangle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/PatternsQ/HoolowRectangle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/PatternsQ_08_12/SolidRectangle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/PatternsQ/SolidRectangle.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -52,33 +60,40 @@
     "Application.Break.executor": "Run",
     "Application.DoWhile.executor": "Run",
     "Application.Example1.executor": "Run",
+    "Application.FloydTriangle.executor": "Run",
+    "Application.HalfPyramid.executor": "Run",
+    "Application.HalfPyramidWithNumber.executor": "Run",
     "Application.HoolowRectangle.executor": "Run",
     "Application.IfElse1.executor": "Run",
     "Application.IfElse2.executor": "Run",
     "Application.IfElse3.executor": "Run",
     "Application.IfElse4.executor": "Run",
     "Application.Input.executor": "Run",
+    "Application.InverseHalfPyramid1.executor": "Run",
+    "Application.InverseHalfPyramidWithNumber.executor": "Run",
     "Application.Loops1.executor": "Run",
     "Application.Q1.executor": "Run",
     "Application.Q2.executor": "Run",
     "Application.Q3.executor": "Run",
     "Application.Q4.executor": "Run",
     "Application.SolidRectangle.executor": "Run",
+    "Application.Trianle01.executor": "Run",
     "Application.Variable.executor": "Run",
     "Application.Whileloop.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "onboarding.tips.debug.path": "C:/Users/dkris/IdeaProjects/JAVA By SK/src/Main.java"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.HoolowRectangle">
-    <configuration name="DoWhile" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Class_02_12_2026.DoWhile" />
+  <component name="RunManager" selected="Application.Trianle01">
+    <configuration name="FloydTriangle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternsQ.FloydTriangle" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Class_02_12_2026.*" />
+          <option name="PATTERN" value="PatternsQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -86,12 +101,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="HoolowRectangle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="PatternsQ_08_12.HoolowRectangle" />
+    <configuration name="HalfPyramidWithNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternsQ.HalfPyramidWithNumber" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="PatternsQ_08_12.*" />
+          <option name="PATTERN" value="PatternsQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -99,12 +114,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Q3" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Class_02_12_2026.Q3" />
+    <configuration name="InverseHalfPyramidWithNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternsQ.InverseHalfPyramidWithNumber" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Class_02_12_2026.*" />
+          <option name="PATTERN" value="PatternsQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -112,12 +127,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Q4" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Class_02_12_2026.Q4" />
+    <configuration name="InverseRotatedHalfPyramid" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternsQ.InverseRotatedHalfPyramid" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="Class_02_12_2026.*" />
+          <option name="PATTERN" value="PatternsQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -125,12 +140,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="SolidRectangle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="PatternsQ_08_12.SolidRectangle" />
+    <configuration name="Trianle01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternsQ.Trianle01" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="PatternsQ_08_12.*" />
+          <option name="PATTERN" value="PatternsQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -140,11 +155,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.HoolowRectangle" />
-        <item itemvalue="Application.SolidRectangle" />
-        <item itemvalue="Application.Q4" />
-        <item itemvalue="Application.Q3" />
-        <item itemvalue="Application.DoWhile" />
+        <item itemvalue="Application.Trianle01" />
+        <item itemvalue="Application.FloydTriangle" />
+        <item itemvalue="Application.InverseHalfPyramidWithNumber" />
+        <item itemvalue="Application.HalfPyramidWithNumber" />
+        <item itemvalue="Application.InverseRotatedHalfPyramid" />
       </list>
     </recent_temporary>
   </component>
@@ -165,12 +180,21 @@
       <option name="project" value="LOCAL" />
       <updated>1796145954408</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Dec 8 Practice JavawithDSA">
+      <option name="closed" value="true" />
+      <created>1796752860176</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796752860176</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Dec 1 Practice JavawithDSA" />
-    <option name="LAST_COMMIT_MESSAGE" value="Dec 1 Practice JavawithDSA" />
+    <MESSAGE value="Dec 8 Practice JavawithDSA" />
+    <option name="LAST_COMMIT_MESSAGE" value="Dec 8 Practice JavawithDSA" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -184,6 +208,11 @@
           <url>file://$PROJECT_DIR$/src/ConditionalStatements/Break.java</url>
           <line>2</line>
           <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/PatternsQ/InverseHalfPyramidWithNumber.java</url>
+          <line>2</line>
+          <option name="timeStamp" value="3" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

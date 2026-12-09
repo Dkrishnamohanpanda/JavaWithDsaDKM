@@ -1,4 +1,4 @@
-package PatternsQ_08_12;
+package PatternsQ;
 
 public class HoolowRectangle {
     public static void main(String[] args) {

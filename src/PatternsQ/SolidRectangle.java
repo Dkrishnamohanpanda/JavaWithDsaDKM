@@ -1,5 +1,5 @@
-package PatternsQ_08_12;
-import java.util.*;
+package PatternsQ;
+
 public class SolidRectangle {
     public static void main(String[] args) {
         //outer loop
