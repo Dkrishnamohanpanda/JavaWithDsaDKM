@@ -5,17 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a1b87990-6c7c-4266-9076-ea00b6aaafa1" name="Changes" comment="Dec 8 Practice JavawithDSA">
-      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ/FloydTriangle.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ/HalfPyramid.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ/HalfPyramidWithNumber.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ/InverseHalfPyramid.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ/InverseHalfPyramidWithNumber.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ/InverseRotatedHalfPyramid.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/PatternsQ/Trianle01.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternAdvanceQ/ButterFlyPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternAdvanceQ/DaimondPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternAdvanceQ/NumberPyramid.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternAdvanceQ/PalindromicPattern.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PatternAdvanceQ/SolidRumbus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P1.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P2.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P3.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P4.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P5.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P6.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P7.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P8.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PracticeJava/P9.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/PatternsQ_08_12/HoolowRectangle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/PatternsQ/HoolowRectangle.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/PatternsQ_08_12/SolidRectangle.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/PatternsQ/SolidRectangle.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -32,18 +36,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Dkrishnamohanpanda"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Dkrishnamohanpanda&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/Dkrishnamohanpanda/JavaWithDsaDKM.git",
-    "accountId": "22da625b-b296-4158-982b-e8a3bacff72b"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Dkrishnamohanpanda/JavaWithDsaDKM.git&quot;,
+    &quot;accountId&quot;: &quot;22da625b-b296-4158-982b-e8a3bacff72b&quot;
   }
-}]]></component>
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 6
 }</component>
@@ -58,6 +62,8 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Break.executor": "Run",
+    "Application.ButterFlyPattern.executor": "Run",
+    "Application.DaimondPattern.executor": "Run",
     "Application.DoWhile.executor": "Run",
     "Application.Example1.executor": "Run",
     "Application.FloydTriangle.executor": "Run",
@@ -72,11 +78,23 @@
     "Application.InverseHalfPyramid1.executor": "Run",
     "Application.InverseHalfPyramidWithNumber.executor": "Run",
     "Application.Loops1.executor": "Run",
+    "Application.NumberPyramid.executor": "Run",
+    "Application.P1.executor": "Run",
+    "Application.P2.executor": "Run",
+    "Application.P3.executor": "Run",
+    "Application.P4.executor": "Run",
+    "Application.P5.executor": "Run",
+    "Application.P6.executor": "Run",
+    "Application.P7.executor": "Run",
+    "Application.P8.executor": "Run",
+    "Application.P9.executor": "Run",
+    "Application.PalindromicPattern.executor": "Run",
     "Application.Q1.executor": "Run",
     "Application.Q2.executor": "Run",
     "Application.Q3.executor": "Run",
     "Application.Q4.executor": "Run",
     "Application.SolidRectangle.executor": "Run",
+    "Application.SolidRumbus.executor": "Run",
     "Application.Trianle01.executor": "Run",
     "Application.Variable.executor": "Run",
     "Application.Whileloop.executor": "Run",
@@ -87,13 +105,13 @@
     "onboarding.tips.debug.path": "C:/Users/dkris/IdeaProjects/JAVA By SK/src/Main.java"
   }
 }]]></component>
-  <component name="RunManager" selected="Application.Trianle01">
-    <configuration name="FloydTriangle" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="PatternsQ.FloydTriangle" />
+  <component name="RunManager" selected="Application.DaimondPattern">
+    <configuration name="ButterFlyPattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternAdvanceQ.ButterFlyPattern" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="PatternsQ.*" />
+          <option name="PATTERN" value="PatternAdvanceQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -101,12 +119,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="HalfPyramidWithNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="PatternsQ.HalfPyramidWithNumber" />
+    <configuration name="DaimondPattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternAdvanceQ.DaimondPattern" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="PatternsQ.*" />
+          <option name="PATTERN" value="PatternAdvanceQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -114,12 +132,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="InverseHalfPyramidWithNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="PatternsQ.InverseHalfPyramidWithNumber" />
+    <configuration name="NumberPyramid" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternAdvanceQ.NumberPyramid" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="PatternsQ.*" />
+          <option name="PATTERN" value="PatternAdvanceQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -127,12 +145,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="InverseRotatedHalfPyramid" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="PatternsQ.InverseRotatedHalfPyramid" />
+    <configuration name="PalindromicPattern" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternAdvanceQ.PalindromicPattern" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="PatternsQ.*" />
+          <option name="PATTERN" value="PatternAdvanceQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -140,12 +158,12 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="Trianle01" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="PatternsQ.Trianle01" />
+    <configuration name="SolidRumbus" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="PatternAdvanceQ.SolidRumbus" />
       <module name="JavaWithDsa" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="PatternsQ.*" />
+          <option name="PATTERN" value="PatternAdvanceQ.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -155,11 +173,11 @@
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Trianle01" />
-        <item itemvalue="Application.FloydTriangle" />
-        <item itemvalue="Application.InverseHalfPyramidWithNumber" />
-        <item itemvalue="Application.HalfPyramidWithNumber" />
-        <item itemvalue="Application.InverseRotatedHalfPyramid" />
+        <item itemvalue="Application.DaimondPattern" />
+        <item itemvalue="Application.PalindromicPattern" />
+        <item itemvalue="Application.NumberPyramid" />
+        <item itemvalue="Application.SolidRumbus" />
+        <item itemvalue="Application.ButterFlyPattern" />
       </list>
     </recent_temporary>
   </component>
@@ -213,6 +231,16 @@
           <url>file://$PROJECT_DIR$/src/PatternsQ/InverseHalfPyramidWithNumber.java</url>
           <line>2</line>
           <option name="timeStamp" value="3" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/PracticeJava/P1.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/PatternAdvanceQ/NumberPyramid.java</url>
+          <line>5</line>
+          <option name="timeStamp" value="5" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
